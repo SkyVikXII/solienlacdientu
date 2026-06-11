@@ -1,0 +1,256 @@
+
+body.u_body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text-main);
+  min-height: 100vh;
+  display:flex;
+  flex-direction:column;
+  background: linear-gradient(180deg, #e3f2ff, #fff);
+}
+
+.u_main{
+  flex:1;
+  padding: 48px 16px 60px;
+}
+
+.u_container{
+  width: min(92%, 1100px);
+  margin: 0 auto;
+}
+
+/* Auth layout (login/register) */
+.u_auth_wrap{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.u_card{
+  width: min(560px, 100%);
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 26px 26px;
+}
+
+.u_title{
+  text-align:center;
+  font-size: 1.75rem;
+  margin: 0 0 6px;
+  font-weight: 800;
+}
+
+.u_subtitle{
+  text-align:center;
+  margin: 0 0 18px;
+  color: var(--text-muted);
+  font-size: .98rem;
+}
+
+.u_form{
+  display:flex;
+  flex-direction:column;
+  gap: 12px;
+}
+
+.u_label{
+  font-weight: 700;
+  font-size: .92rem;
+  margin-bottom: 6px;
+}
+
+.u_help{
+  color: var(--text-muted);
+  font-size: .9rem;
+  margin-top: 6px;
+  line-height: 1.45;
+}
+
+.u_input, .u_select{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.u_input:focus, .u_select:focus{
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(74,138,244,.18);
+}
+
+.u_btn{
+  margin-top: 6px;
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform .05s ease, background .15s ease;
+}
+
+.u_btn:hover{ background: var(--primary-dark); }
+.u_btn:active{ transform: translateY(1px); }
+
+.u_linkline{
+  text-align:center;
+  margin-top: 14px;
+  color: var(--text-muted);
+  font-size: .95rem;
+}
+
+.u_linkline a{
+  color: var(--primary-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.u_linkline a:hover{ text-decoration: underline; }
+
+/* Alerts */
+.u_alert{
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: .92rem;
+  border: 1px solid transparent;
+}
+
+.u_alert_error{
+  background: #ffe9e9;
+  border-color: #ffc7c7;
+  color: #9b1c1c;
+}
+
+.u_alert_success{
+  background: #eafff0;
+  border-color: #b7f3c9;
+  color: #166534;
+}
+
+.u_errors{
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* Profile page (user/v_index.php) */
+.u_profile_header{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.u_profile_header h1{
+  margin:0;
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+
+.u_profile_header p{
+  margin: 6px 0 0;
+  color: var(--text-muted);
+}
+
+.u_profile_card{
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.u_profile_grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+  margin-top: 10px;
+}
+
+.u_row{
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 12px;
+  background: #fff;
+}
+
+.u_row .k{
+  color: var(--text-muted);
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin-bottom: 4px;
+}
+
+.u_row .v{
+  font-weight: 800;
+  color: var(--text-main);
+  word-break: break-word;
+}
+
+.u_divider{
+  border: none;
+  border-top: 1px dashed var(--border);
+  margin: 16px 0;
+}
+
+.u_actions{
+  display:flex;
+  justify-content:flex-end;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.u_btn_outline{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: var(--text-main);
+  font-weight: 800;
+  text-decoration:none;
+}
+
+.u_btn_outline:hover{
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+.u_btn_danger{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #fecaca;
+  background: #fff;
+  color: #b91c1c;
+  font-weight: 900;
+  text-decoration:none;
+}
+
+.u_btn_danger:hover{
+  background:#fff1f1;
+}
+
+/* hidden input */
+.u_hidden{ display:none; }
+
+/* Responsive */
+@media (max-width: 720px){
+  .u_card{ padding: 20px; }
+  .u_profile_grid{ grid-template-columns: 1fr; }
+  .u_main{ padding: 32px 12px 50px; }
+}
